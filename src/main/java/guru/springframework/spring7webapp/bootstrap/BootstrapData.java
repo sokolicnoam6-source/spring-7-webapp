@@ -49,6 +49,8 @@ public class BootstrapData implements CommandLineRunner {
         bookRepositories.save(dddSaved);
 
         ericSaved.getBooks().add(dddSaved);
+        dddSaved.getAuthors().add(ericSaved);
+
         System.out.println("In Bootstrap");
         System.out.println("Author Count :" + authorRepositories.count());
         System.out.println("Book Count " + bookRepositories.count());
